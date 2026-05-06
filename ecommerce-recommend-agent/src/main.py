@@ -34,8 +34,6 @@
     >>> recommendations = system.generate_recommendations(user_id='1')
     >>> explanation = system.explain_recommendations(recommendations)
 
-作者：毕业设计项目
-日期：2024年
 """
 
 import os
